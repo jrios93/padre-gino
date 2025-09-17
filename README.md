@@ -1,12 +1,35 @@
-# React + Vite
+# 🍕 Pizza App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación sencilla de pedidos de pizza hecha con **React 18**.  
+Los datos se sirven desde un **mini servidor local** y los estilos están definidos en **CSS**.  
+Próximamente será migrada a **React 19** con nuevas mejoras.
 
-Currently, two official plugins are available:
+## 🚀 Instalación
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+1. Clona este repositorio:
+   ```bash
+   git clone https://github.com/tuusuario/pizza-app.git
+   cd pizza-app
+   ```
+2. Instala dependencias:
+   npm install
+3. Inicia el mini servidor de datos:
+   npm run server
+4. Levanta la aplicación:
+   npm run dev
+5. Abre en tu navegador:
+   http://localhost:5173
 
-## Expanding the ESLint configuration
+🛠️ Tecnologías
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+    . React 18 (futuro upgrade a React 19)
+
+    . Node.js para el mini servidor de datos
+
+    . CSS para estilos
+
+📌 Notas
+
+    . La data de pizzas proviene de un mini server local incluido en el proyecto.
+
+    . Los estilos en CSS están en este repositorio.
